@@ -34,7 +34,7 @@ const amy = {
   isAmbassador: false,
 }
 
-const prices = [34, 5, 2, 40, 10]
+const prices = [34, 5, 2, 40, 10, 20]
 const shippingCost = 50
 let utenteCheEffettuaLAcquisto = marco //cambia il valore qui per provare se il tuo algoritmo funziona!
 
