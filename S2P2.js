@@ -65,3 +65,9 @@ if(somma > 100) {
 }
 
 console.log('prezzo totale e spedizione' , somma)
+let users = []
+users.push(marco, amy, paul)
+console.log(users);
+
+for (let i = 0; i < users.length; i++)
+  console.log(users[i].name + ' ' + users [i]. lastName)
